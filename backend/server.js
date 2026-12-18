@@ -8,8 +8,6 @@ const __dirname = path.dirname(__filename);
 const IS_RENDER = !!process.env.PORT; // ✅ 추가
 
 console.log("📂 현재 실행 경로:", process.cwd());
-console.log("✅ env 테스트 (API KEY):", process.env.COOLSMS_API_KEY || "값 없음");
-console.log("✅ env 테스트 (SENDER):", process.env.COOLSMS_SENDER || "값 없음");
 console.log("✅ JWT_SECRET:", process.env.JWT_SECRET ? "Loaded" : "❌ Not Loaded");
 
 // ✅ 그 후에 다른 모듈 import

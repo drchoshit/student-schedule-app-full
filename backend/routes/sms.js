@@ -24,10 +24,9 @@ router.post("/send", async (req, res) => {
       text
     });
 
-    console.log("✅ 문자 전송 성공:", result);
     res.json({ success: true, result });
   } catch (error) {
-    console.error("❌ 문자 전송 에러:", error);
+    console.error("❌ 문자 전송 에러:");
     res.status(500).json({
       success: false,
       error: error.message || "Unknown error"
